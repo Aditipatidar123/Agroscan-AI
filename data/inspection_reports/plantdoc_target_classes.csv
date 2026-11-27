@@ -1,0 +1,16 @@
+class,total_boxes,unique_images,train_boxes,test_boxes,train_images,test_images
+Corn Gray leaf spot,79,68,75,4,64,4
+Corn leaf blight,372,193,360,12,181,12
+Corn rust leaf,127,116,117,10,106,10
+Potato leaf,11,3,11,0,3,0
+Potato leaf early blight,333,120,316,17,112,8
+Potato leaf late blight,250,106,240,10,98,8
+Tomato Early blight leaf,214,90,195,19,81,9
+Tomato Septoria leaf spot,436,150,412,24,140,11
+Tomato leaf,396,72,369,27,64,8
+Tomato leaf bacterial spot,280,113,266,14,104,9
+Tomato leaf late blight,221,112,207,14,102,10
+Tomato leaf mosaic virus,261,55,225,36,45,10
+Tomato leaf yellow virus,829,75,787,42,70,6
+Tomato mold leaf,293,91,277,16,85,6
+Tomato two spotted spider mites leaf,2,2,2,0,2,0

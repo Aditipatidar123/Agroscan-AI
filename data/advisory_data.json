@@ -1,0 +1,583 @@
+{
+  "tomato_early_blight": {
+    "disease_name": "Tomato Early Blight",
+    "scientific_name": "Alternaria solani",
+    "affected_crops": [
+      "Tomato",
+      "Potato",
+      "Eggplant"
+    ],
+    "symptoms": "Dark brown to black spots with concentric rings (target-like pattern) appearing initially on older lower leaves. Leaves yellow around spots and drop prematurely.",
+    "favorable_conditions": "Warm temperatures (24-29\u00b0C) accompanied by high humidity, frequent rain, or heavy dew.",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf area affected. Confined to bottom canopy leaves.",
+      "Moderate": "10% to 30% leaf area affected. Spreading to middle canopy with moderate defoliation.",
+      "Severe": "Greater than 30% leaf area affected. Upper canopy, stems, and fruits showing dark sunken lesions; severe defoliation."
+    },
+    "preventive_measures": [
+      "Practice 2-3 year crop rotation with non-solanaceous crops.",
+      "Ensure adequate plant spacing (at least 60 cm) to improve air circulation.",
+      "Use drip irrigation instead of overhead sprinklers to keep foliage dry.",
+      "Mulch soil around plants to prevent soil-borne fungal spores from splashing onto lower leaves.",
+      "Disinfect pruning tools and remove volunteer tomato plants."
+    ],
+    "biological_organic_treatments": [
+      "Foliar spray of Bacillus subtilis or Trichoderma viride culture (5 g/L).",
+      "Apply 0.5% - 1% Cold-pressed Neem oil spray during early morning or late evening.",
+      "Apply copper hydroxide or Bordeaux mixture (1%) as organic protective shield."
+    ],
+    "chemical_management": [
+      "Apply Chlorothalonil (2 g/L) or Mancozeb 75% WP (2.5 g/L) as a protective contact fungicide.",
+      "For curative action in moderate/severe outbreaks, apply Azoxystrobin (1 ml/L) or Difenoconazole 25% EC (0.5 ml/L).",
+      "Rotate fungicide chemical classes to prevent resistance development."
+    ],
+    "field_actions": [
+      "Prune and safely burn or bury severely infected lower leaves; do NOT compost them.",
+      "Avoid handling or weeding wet plants to curb spore dispersion.",
+      "Verify soil drainage and inspect neighboring plots for initial symptoms."
+    ]
+  },
+  "tomato_late_blight": {
+    "disease_name": "Tomato Late Blight",
+    "scientific_name": "Phytophthora infestans",
+    "affected_crops": [
+      "Tomato",
+      "Potato"
+    ],
+    "symptoms": "Water-soaked irregular pale green to dark brown patches that enlarge rapidly. White cottony fungal growth on underside of leaves in humid conditions. Stems turn dark brown to black.",
+    "favorable_conditions": "Cool (15-21\u00b0C) and wet weather with relative humidity above 90%.",
+    "severity_levels": {
+      "Mild": "Less than 10% foliage affected with small water-soaked lesions.",
+      "Moderate": "10% to 30% area affected; stem lesions visible, rapid spread potential.",
+      "Severe": "Greater than 30% area affected; extensive vine collapse, fruit rot, crop loss risk."
+    },
+    "preventive_measures": [
+      "Plant certified disease-free seeds and blight-resistant tomato cultivars.",
+      "Destroy potato cull piles and volunteer tomato plants nearby.",
+      "Avoid overhead watering; maintain low humidity in polyhouses/fields.",
+      "Increase row spacing for fast canopy drying."
+    ],
+    "biological_organic_treatments": [
+      "Fixed copper formulations (Copper oxychloride 50% WP @ 2.5 g/L).",
+      "Application of bio-control agents like Pseudomonas fluorescens (10 g/L).",
+      "Bio-fungicides containing Bacillus amyloliquefaciens."
+    ],
+    "chemical_management": [
+      "Preventive spray: Mancozeb 75% WP @ 2.5 g/L or Chlorothalonil @ 2 g/L.",
+      "Curative / Systemic spray: Metalaxyl 8% + Mancozeb 64% WP @ 2.5 g/L or Cymoxanil + Mancozeb @ 2 g/L.",
+      "Emergency curative: Dimethomorph 50% WP @ 1 g/L."
+    ],
+    "field_actions": [
+      "Immediately isolate affected field sections; restrict field personnel movement.",
+      "Uproot and destroy heavily infested plants in sealed bags.",
+      "Spray systemic fungicide across buffer zones within 24 hours."
+    ]
+  },
+  "potato_early_blight": {
+    "disease_name": "Potato Early Blight",
+    "scientific_name": "Alternaria solani",
+    "affected_crops": [
+      "Potato",
+      "Tomato"
+    ],
+    "symptoms": "Small brown-black spots with concentric rings appearing on older foliage. Leaves become chlorotic, curl, and senesce early.",
+    "favorable_conditions": "Warm temperatures (24-30\u00b0C) with alternating wet and dry periods.",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf canopy showing early target spots.",
+      "Moderate": "10% to 30% leaf canopy damaged; tuber yield potential threatened.",
+      "Severe": "Greater than 30% leaf damage with premature defoliation."
+    },
+    "preventive_measures": [
+      "Use certified disease-free seed tubers.",
+      "Maintain adequate plant nutrition, especially nitrogen and potassium, to prevent plant stress.",
+      "Avoid harvesting immature tubers with tender skin that damages easily."
+    ],
+    "biological_organic_treatments": [
+      "Apply Trichoderma harzianum soil and foliar treatments.",
+      "Spray 3% neem seed kernel extract (NSKE).",
+      "Copper octanoate foliar spray."
+    ],
+    "chemical_management": [
+      "Spray Mancozeb 75% WP (2 g/L) or Propineb 70% WP (2 g/L) at first sign of disease.",
+      "Apply Pyraclostrobin or Tebuconazole if spots advance towards the upper canopy."
+    ],
+    "field_actions": [
+      "Adjust irrigation schedules to morning hours so vines dry before nightfall.",
+      "Rogue out heavily diseased vines before vine killing/harvesting."
+    ]
+  },
+  "potato_late_blight": {
+    "disease_name": "Potato Late Blight",
+    "scientific_name": "Phytophthora infestans",
+    "affected_crops": [
+      "Potato",
+      "Tomato"
+    ],
+    "symptoms": "Rapidly expanding water-soaked spots with purplish-brown centers and pale green halos. White sporulation beneath leaves in damp conditions. Tubers exhibit dry, granular, reddish-brown rot.",
+    "favorable_conditions": "High humidity (>90%) and moderate temperatures (12-22\u00b0C).",
+    "severity_levels": {
+      "Mild": "Under 10% foliage affected; isolated leaf tips infected.",
+      "Moderate": "10% to 30% foliage affected; stem lesions evident, spore spread active.",
+      "Severe": "Over 30% foliage destroyed; canopy collapse, imminent tuber infection risk."
+    },
+    "preventive_measures": [
+      "Plant certified resistant varieties (e.g., Kufri Girdhari, Kufri Himalini).",
+      "Ensure deep hilling of potato tubers to prevent wash-in of spores from rain/irrigation.",
+      "Eliminate cull piles, volunteer potatoes, and nightshade weeds."
+    ],
+    "biological_organic_treatments": [
+      "Copper hydroxide spray @ 2 g/L.",
+      "Foliar spray with Pseudomonas fluorescens suspension @ 5 g/L."
+    ],
+    "chemical_management": [
+      "Prophylactic: Mancozeb 75% WP @ 2.5 g/L or Chlorothalonil 75% WP @ 2 g/L.",
+      "Systemic during infection: Metalaxyl + Mancozeb (Ridomil MZ) @ 2.5 g/L or Fenamidone + Mancozeb (Sectin) @ 2.5 g/L.",
+      "Follow up with Cyazofamid @ 1.5 ml/L if conditions remain persistently wet."
+    ],
+    "field_actions": [
+      "Terminate vine growth 10-14 days before harvest to eliminate spore hosts.",
+      "Do not harvest when soil is wet to prevent tuber contamination."
+    ]
+  },
+  "corn_common_rust": {
+    "disease_name": "Corn Common Rust",
+    "scientific_name": "Puccinia sorghi",
+    "affected_crops": [
+      "Corn / Maize"
+    ],
+    "symptoms": "Golden brown to cinnamon-brown powdery pustules (uredinia) scattered on both upper and lower leaf surfaces. Pustules turn brownish-black as plant matures.",
+    "favorable_conditions": "Cool to moderate temperatures (16-25\u00b0C) and high relative humidity (>95%).",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf area covered with scattered rust pustules.",
+      "Moderate": "10% to 30% leaf area covered; pustules coalesce, chlorosis observed.",
+      "Severe": "Greater than 30% leaf area covered; leaves dry up, photosynthetic capacity reduced severely."
+    },
+    "preventive_measures": [
+      "Select rust-resistant hybrid seed varieties.",
+      "Plant early in the season to avoid peak spore dispersal periods.",
+      "Maintain balanced soil fertility (avoid excessive nitrogen fertilization)."
+    ],
+    "biological_organic_treatments": [
+      "Apply sulfur-based organic dust or wettable sulfur (3 g/L).",
+      "Spray bio-fungicide formulation containing Bacillus subtilis."
+    ],
+    "chemical_management": [
+      "Foliar spray of Azoxystrobin + Difenoconazole (1 ml/L) or Propiconazole 25% EC (1 ml/L).",
+      "Apply Pyraclostrobin (0.75 ml/L) at tasseling stage if disease is spreading upward."
+    ],
+    "field_actions": [
+      "Inspect leaves above the ear leaf; if pustules appear prior to silking, treat promptly.",
+      "Plow under crop residue after harvest to facilitate organic decay."
+    ]
+  },
+  "bell_pepper_bacterial_spot": {
+    "disease_name": "Bell Pepper Bacterial Spot",
+    "scientific_name": "Xanthomonas campestris pv. vesicatoria",
+    "affected_crops": [
+      "Bell Pepper",
+      "Chilli",
+      "Tomato"
+    ],
+    "symptoms": "Small, yellow-green spots on young leaves that turn dark brown with water-soaked borders. Spots on fruits appear raised, rough, and wart-like.",
+    "favorable_conditions": "Warm temperatures (25-30\u00b0C) and high rainfall with driving winds.",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf surface affected with small isolated specks.",
+      "Moderate": "10% to 30% leaf area affected; moderate leaf dropping and flower drop.",
+      "Severe": "Greater than 30% foliage affected; extensive defoliation leading to sunscald on fruits."
+    },
+    "preventive_measures": [
+      "Use certified pathogen-free seeds or hot water treated seeds (50\u00b0C for 25 mins).",
+      "Avoid overhead irrigation; avoid working in fields when foliage is wet.",
+      "Rotate with non-host crops (corn, beans, brassicas) for 2 seasons."
+    ],
+    "biological_organic_treatments": [
+      "Bacteriophage applications targeting Xanthomonas strains.",
+      "Apply Copper octanoate or Copper soap sprays.",
+      "Spray Streptomyces-based bio-protectants."
+    ],
+    "chemical_management": [
+      "Combined spray of Copper oxychloride 50% WP (2.5 g/L) + Streptocycline (100 ppm, approx 0.1 g/L).",
+      "Kasugamycin 3% SL @ 2 ml/L during initial spotting."
+    ],
+    "field_actions": [
+      "Strip severely infected lower leaves and safely dispose of them outside the field.",
+      "Sterilize stakes and cages before reusing in upcoming cycles."
+    ]
+  },
+  "apple_scab": {
+    "disease_name": "Apple Scab",
+    "scientific_name": "Venturia inaequalis",
+    "affected_crops": [
+      "Apple",
+      "Crabapple",
+      "Pear"
+    ],
+    "symptoms": "Olive-green, velvety, circular spots with feathery edges on leaves. Later turning dark brown or black with corky, scabby lesions on fruits.",
+    "favorable_conditions": "Cool, wet spring weather (13-24\u00b0C) with persistent leaf wetness.",
+    "severity_levels": {
+      "Mild": "Under 10% leaf surface with early olive spots.",
+      "Moderate": "10% to 30% leaf surface spotted; some leaf distortion.",
+      "Severe": "Over 30% leaf surface spotted; fruit cracking, deformation, early leaf drop."
+    },
+    "preventive_measures": [
+      "Plant scab-resistant cultivars (e.g., Enterprise, Liberty, Prima).",
+      "Rake and shred fallen apple leaves in autumn or apply urea (5%) to speed leaf decomposition.",
+      "Prune canopies to improve sunlight penetration and air movement."
+    ],
+    "biological_organic_treatments": [
+      "Lime sulfur sprays during dormant to green tip stages.",
+      "Potassium bicarbonate (3-5 g/L) spray as post-infection organic control.",
+      "Sulfur wettable powder @ 3 g/L."
+    ],
+    "chemical_management": [
+      "Protectant spray: Captan 50% WP (2 g/L) or Dithianon (1.5 g/L).",
+      "Systemic post-infection: Difenoconazole (0.3 ml/L) or Myclobutanil (0.5 ml/L) within 72 hours of rain."
+    ],
+    "field_actions": [
+      "Monitor leaf wetness duration after rain events to determine infection risks.",
+      "Prune water sprouts and center branches during winter."
+    ]
+  },
+  "rice_blast": {
+    "disease_name": "Rice Blast",
+    "scientific_name": "Magnaporthe oryzae",
+    "affected_crops": [
+      "Rice / Paddy"
+    ],
+    "symptoms": "Diamond/spindle-shaped lesions with grayish centers and brown/reddish borders on leaf blades. Neck blast causes blackening and rotting of panicle nodes resulting in blank grains.",
+    "favorable_conditions": "Moderate temperatures (24-28\u00b0C), high relative humidity (>90%), and prolonged dew.",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf area with small spindle spots.",
+      "Moderate": "10% to 30% leaf area affected; spots coalescing and causing tip drying.",
+      "Severe": "Greater than 30% leaf damage or neck rot present; panicles turn white and break."
+    },
+    "preventive_measures": [
+      "Treat seeds with Carbendazim or Tricyclazole @ 2 g/kg seed before sowing.",
+      "Avoid excessive split doses of Nitrogen fertilizer; apply balanced potash.",
+      "Maintain uniform water level in paddy fields."
+    ],
+    "biological_organic_treatments": [
+      "Pseudomonas fluorescens seed treatment (10 g/kg) and foliar spray @ 2.5 kg/ha.",
+      "Neem seed kernel extract (NSKE 5%) spray."
+    ],
+    "chemical_management": [
+      "Foliar spray of Tricyclazole 75% WP @ 0.6 g/L (most effective against blast).",
+      "Alternatively apply Isoprothiolane 40% EC @ 1.5 ml/L or Kasugamycin 3% SL @ 2.5 ml/L."
+    ],
+    "field_actions": [
+      "Drain water temporarily if standing water is stagnant, then replenish fresh water.",
+      "Spray immediately if spindle lesions appear before heading stage to avoid neck blast."
+    ]
+  },
+  "healthy_plant": {
+    "disease_name": "Healthy Plant (No Disease Detected)",
+    "scientific_name": "N/A",
+    "affected_crops": [
+      "All Crops"
+    ],
+    "symptoms": "Foliage is green, turgid, and free of visible chlorosis, necrosis, rust pustules, or pathogen sporulation.",
+    "favorable_conditions": "Optimal growing conditions with proper sunlight, water, and nutrient balance.",
+    "severity_levels": {
+      "Mild": "0% affected area. Plant is in optimal health.",
+      "Moderate": "N/A",
+      "Severe": "N/A"
+    },
+    "preventive_measures": [
+      "Continue regular irrigation and balanced soil nutrient management.",
+      "Conduct routine scouting once or twice a week for early pest/pathogen signs.",
+      "Keep field edges clear of weeds that serve as alternate hosts for pathogens."
+    ],
+    "biological_organic_treatments": [
+      "Maintain preventative organic foliar sprays like neem oil or bio-fertilizers as routine boosters."
+    ],
+    "chemical_management": [
+      "No chemical fungicides or bactericides required at this stage."
+    ],
+    "field_actions": [
+      "Maintain current agronomic practices.",
+      "Record healthy baseline observations for future comparison."
+    ]
+  },
+  "tomato_healthy": {
+    "disease_name": "Tomato Healthy Foliage",
+    "scientific_name": "Solanum lycopersicum",
+    "affected_crops": [
+      "Tomato"
+    ],
+    "symptoms": "Leaf canopy is vibrant green, turgid, and completely free of foliar spots, mosaic mottling, or curling.",
+    "favorable_conditions": "Balanced soil fertility (N-P-K), consistent drip irrigation, and 6-8 hours of direct daily sunlight.",
+    "severity_levels": {
+      "Mild": "Optimal crop vigor. No symptoms present.",
+      "Moderate": "N/A",
+      "Severe": "N/A"
+    },
+    "preventive_measures": [
+      "Maintain regular drip irrigation; avoid wetting the foliage.",
+      "Apply balanced NPK fertilizer with adequate calcium to prevent blossom end rot.",
+      "Scout lower leaves weekly for early signs of fungal or bacterial spotting."
+    ],
+    "biological_organic_treatments": [
+      "Prophylactic spray of neem oil (0.5%) every 14 days to deter aphids and whiteflies.",
+      "Soil inoculation with Trichoderma harzianum or Bacillus subtilis to promote root health."
+    ],
+    "chemical_management": [
+      "No chemical pesticides or fungicides required at this stage."
+    ],
+    "field_actions": [
+      "Prune suckers and lowest foliage touching the soil to enhance aeration.",
+      "Stake or cage tomato plants securely."
+    ]
+  },
+  "tomato_bacterial_spot": {
+    "disease_name": "Tomato Bacterial Spot",
+    "scientific_name": "Xanthomonas campestris pv. vesicatoria",
+    "affected_crops": [
+      "Tomato",
+      "Bell Pepper"
+    ],
+    "symptoms": "Small (1-3 mm), dark brown, water-soaked circular lesions on leaves, often surrounded by yellow halos. Severe infections cause foliar scorching and premature defoliation.",
+    "favorable_conditions": "Warm temperatures (24-30\u00b0C) with frequent rain, high humidity, or overhead sprinkler splashing.",
+    "severity_levels": {
+      "Mild": "Less than 10% foliage affected with localized small necrotic specks.",
+      "Moderate": "10% to 30% leaf area affected; lesions coalescing, moderate leaf dropping.",
+      "Severe": "Greater than 30% canopy affected; extensive defoliation, exposing green fruit to sunscald."
+    },
+    "preventive_measures": [
+      "Use certified pathogen-free, hot-water-treated seed (50\u00b0C for 25 minutes).",
+      "Implement strict 2-year crop rotation with non-solanaceous crops (e.g., maize, beans).",
+      "Never work in tomato fields when leaves are wet to prevent bacterial transmission."
+    ],
+    "biological_organic_treatments": [
+      "Copper octanoate or fixed copper hydroxide formulations (2 g/L).",
+      "Foliar spray with bacteriophage-based biopesticides specifically targeting Xanthomonas."
+    ],
+    "chemical_management": [
+      "Combined protectant spray of Copper oxychloride 50% WP (2.5 g/L) + Streptocycline (100 ppm, approx 0.1 g/L).",
+      "Apply Kasugamycin 3% SL @ 2 ml/L during initial leaf spotting."
+    ],
+    "field_actions": [
+      "Rogue out and destroy infected seedlings immediately.",
+      "Disinfect wooden stakes and pruning shears with 10% bleach solution between rows."
+    ]
+  },
+  "tomato_septoria_leaf_spot": {
+    "disease_name": "Tomato Septoria Leaf Spot",
+    "scientific_name": "Septoria lycopersici",
+    "affected_crops": [
+      "Tomato",
+      "Solanaceous weeds"
+    ],
+    "symptoms": "Numerous small circular spots (2-4 mm) with gray or tan centers and dark brown borders. Tiny black specks (pycnidia) visible inside mature spots.",
+    "favorable_conditions": "Moderate to warm temperatures (20-25\u00b0C) with extended leaf wetness (>8 hours).",
+    "severity_levels": {
+      "Mild": "Less than 10% lower leaf canopy spotted; upper canopy completely clean.",
+      "Moderate": "10% to 30% canopy affected; spots spreading rapidly upwards through middle leaves.",
+      "Severe": "Greater than 30% defoliation; severe canopy collapse threatening fruit development."
+    },
+    "preventive_measures": [
+      "Mulch soil with straw or plastic film to eliminate rain-splash transmission from soil.",
+      "Widen plant spacing (75 cm between rows) to promote rapid leaf drying.",
+      "Eradicate solanaceous weeds such as horse nettle and nightshade around field borders."
+    ],
+    "biological_organic_treatments": [
+      "Spray copper sulfate or Bordeaux mixture (1%) as a preventive protective barrier.",
+      "Apply Bacillus amyloliquefaciens foliar bioprotectant."
+    ],
+    "chemical_management": [
+      "Protective spray: Chlorothalonil 75% WP @ 2 g/L or Mancozeb @ 2.5 g/L at first sign of lower spotting.",
+      "Curative systemic spray: Difenoconazole 25% EC (0.5 ml/L) or Azoxystrobin (1 ml/L)."
+    ],
+    "field_actions": [
+      "Strip off and bag diseased lower leaves; do NOT drop them into the furrow.",
+      "Deep plow or remove all crop debris immediately following final harvest."
+    ]
+  },
+  "tomato_leaf_mold": {
+    "disease_name": "Tomato Leaf Mold",
+    "scientific_name": "Passalora fulva (Cladosporium fulvum)",
+    "affected_crops": [
+      "Tomato (especially greenhouse / polyhouse)"
+    ],
+    "symptoms": "Pale green to pale yellow chlorotic spots on upper leaf surfaces, corresponding to olive-green to grayish velvety fungal patches on lower leaf surfaces.",
+    "favorable_conditions": "High relative humidity (>85%) and moderate temperatures (21-24\u00b0C); common in poorly ventilated tunnels.",
+    "severity_levels": {
+      "Mild": "Less than 10% foliage showing light yellow patches on lower canopy.",
+      "Moderate": "10% to 30% leaf area affected; velvety spore masses expanding on leaf undersides.",
+      "Severe": "Greater than 30% canopy withered, leaves curl, die and drop prematurely."
+    },
+    "preventive_measures": [
+      "Ensure maximum polyhouse ventilation and air movement using exhaust fans.",
+      "Maintain plant spacing to prevent dense, touching canopies.",
+      "Select resistant cultivars possessing Cf resistance genes."
+    ],
+    "biological_organic_treatments": [
+      "Spray potassium bicarbonate (3-5 g/L) to alter leaf surface pH against spores.",
+      "Apply bio-fungicides based on Trichoderma harzianum or Bacillus subtilis."
+    ],
+    "chemical_management": [
+      "Foliar spray with Copper hydroxide (2 g/L) or Mancozeb (2.5 g/L).",
+      "For severe outbreaks: Boscalid or Cyazofamid applied according to label rate."
+    ],
+    "field_actions": [
+      "Prune dense foliage to let air circulate freely.",
+      "Keep greenhouse relative humidity below 80% through morning venting."
+    ]
+  },
+  "tomato_mosaic_virus": {
+    "disease_name": "Tomato Mosaic Virus (ToMV)",
+    "scientific_name": "Tomato mosaic tobamovirus",
+    "affected_crops": [
+      "Tomato",
+      "Pepper",
+      "Eggplant"
+    ],
+    "symptoms": "Alternating light and dark green mosaic pattern on foliage, leaf distortion (shoestring effect or blistering), and stunted plant growth.",
+    "favorable_conditions": "Easily transmitted mechanically via tools, contaminated hands, clothing, or infected seed.",
+    "severity_levels": {
+      "Mild": "Mottling confined to young apical shoots; minimal stunting.",
+      "Moderate": "10% to 30% foliage distorted; noticeable reduction in flower set.",
+      "Severe": "Over 30% canopy severely stunted with internal browning of tomato fruits."
+    },
+    "preventive_measures": [
+      "Use certified virus-free seed treated with trisodium phosphate (10% TSP) or dry heat.",
+      "Thoroughly wash hands with soap or skimmed milk solution prior to handling tomato plants.",
+      "Prohibit tobacco smoking or handling near tomato greenhouses (tobacco harbors tobamoviruses)."
+    ],
+    "biological_organic_treatments": [
+      "Spray skim milk or non-fat milk (20% concentration) on seedlings to neutralize mechanical virus particles on foliage."
+    ],
+    "chemical_management": [
+      "No chemical viricides exist to cure viral infection. Focus entirely on sanitation and vectors."
+    ],
+    "field_actions": [
+      "Immediately rogue and safely incinerate virus-infected plants in plastic bags.",
+      "Disinfect all stakes, tools, and wire trellises with 20% household bleach or TSP."
+    ]
+  },
+  "tomato_yellow_leaf_curl": {
+    "disease_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "scientific_name": "Tomato yellow leaf curl begomovirus",
+    "affected_crops": [
+      "Tomato",
+      "Pepper",
+      "Bean"
+    ],
+    "symptoms": "Severe upward curling and cupping of leaf margins, prominent interveinal chlorosis (yellowing), dramatic plant stunting, and bushy upright shoot habit.",
+    "favorable_conditions": "Vector-driven: transmitted by the silverleaf whitefly (Bemisia tabaci) in warm, dry weather.",
+    "severity_levels": {
+      "Mild": "Early upward cupping on top young growth; plant height near normal.",
+      "Moderate": "10% to 30% canopy curled and yellowed; significant flower abscission.",
+      "Severe": "Severe plant dwarfism; complete cessation of fruit production."
+    },
+    "preventive_measures": [
+      "Install 50-mesh insect-proof screening on greenhouse vents.",
+      "Erect yellow sticky traps (1 trap per 10-20 sq meters) to monitor and mass-trap whiteflies.",
+      "Grow TYLCV-resistant hybrid tomato varieties (e.g., cultivars with Ty genes)."
+    ],
+    "biological_organic_treatments": [
+      "Spray insecticidal soap or horticultural mineral oil (1-2%) to smother whitefly nymphs.",
+      "Release predatory biocontrol agents such as Encarsia formosa or Chrysoperla carnea."
+    ],
+    "chemical_management": [
+      "Control whitefly vectors: Imidacloprid 17.8% SL (0.5 ml/L) or Thiamethoxam 25% WG (0.3 g/L).",
+      "Alternate with Spiromesifen 22.9% SC (1 ml/L) or Pyriproxyfen 10% EC to avoid insecticide resistance."
+    ],
+    "field_actions": [
+      "Eradicate wild weed reservoirs (especially Malvaceae and Solanaceae weeds) bordering fields.",
+      "Uproot and destroy heavily stunted plants to prevent whiteflies spreading virus to neighbors."
+    ]
+  },
+  "potato_healthy": {
+    "disease_name": "Potato Healthy Foliage",
+    "scientific_name": "Solanum tuberosum",
+    "affected_crops": [
+      "Potato"
+    ],
+    "symptoms": "Vigorous, dark green foliage with upright stems, healthy compound leaves, and absence of necrotic blights or chlorotic rings.",
+    "favorable_conditions": "Cool to moderate weather (15-22\u00b0C), well-drained loamy soil, and balanced moisture.",
+    "severity_levels": {
+      "Mild": "Optimal canopy vigor. Zero lesion symptoms.",
+      "Moderate": "N/A",
+      "Severe": "N/A"
+    },
+    "preventive_measures": [
+      "Hill up potato rows 2-3 times during the season to bury growing tubers safely.",
+      "Maintain adequate potassium and phosphorus levels to build strong plant tissue defenses.",
+      "Monitor weather forecasts for late blight alert conditions (Smith periods)."
+    ],
+    "biological_organic_treatments": [
+      "Preventive application of copper octanoate or bio-protectant Trichoderma viride.",
+      "Routine neem extract spray to repel potato flea beetles and aphids."
+    ],
+    "chemical_management": [
+      "No curative fungicide required. Apply prophylactic Mancozeb (2 g/L) only if cool rainy weather threatens."
+    ],
+    "field_actions": [
+      "Maintain proper drainage; avoid ponding in furrows.",
+      "Scout lower leaves every 3-4 days in wet weather."
+    ]
+  },
+  "corn_leaf_blight": {
+    "disease_name": "Northern Corn Leaf Blight (NCLB)",
+    "scientific_name": "Exserohilum turcicum (Setosphaeria turcica)",
+    "affected_crops": [
+      "Corn / Maize",
+      "Sorghum"
+    ],
+    "symptoms": "Long, elliptical, cigar-shaped grayish-green to tan lesions (2.5 to 15 cm long) on leaves. Lesions can coalesce, causing large areas of foliar death.",
+    "favorable_conditions": "Moderate temperatures (18-27\u00b0C) accompanied by heavy dew and frequent rainfall.",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf canopy displaying isolated cigar-shaped spots on lower leaves.",
+      "Moderate": "10% to 30% leaf area blighted; lesions progressing upward toward the ear leaf.",
+      "Severe": "Greater than 30% leaf canopy killed; extensive premature drying, high grain loss risk."
+    },
+    "preventive_measures": [
+      "Plant certified NCLB-resistant maize hybrids with Ht resistance genes.",
+      "Practice crop rotation with non-host crops like soybeans or alfalfa for 1-2 seasons.",
+      "Plow under infected crop residue after harvest to accelerate fungal breakdown."
+    ],
+    "biological_organic_treatments": [
+      "Foliar spray with Bacillus subtilis or Trichoderma-based bio-fungicides.",
+      "Apply liquid copper formulations in organic production."
+    ],
+    "chemical_management": [
+      "Apply Azoxystrobin + Difenoconazole (1 ml/L) or Pyraclostrobin (0.75 ml/L) if disease reaches ear leaf.",
+      "Apply Propiconazole 25% EC (1 ml/L) at or before tasseling stage."
+    ],
+    "field_actions": [
+      "Inspect fields starting at V6-V8 stage, especially lower canopy leaves.",
+      "Avoid high density planting that traps humidity inside the maize canopy."
+    ]
+  },
+  "corn_gray_leaf_spot": {
+    "disease_name": "Corn Gray Leaf Spot (GLS)",
+    "scientific_name": "Cercospora zeae-maydis",
+    "affected_crops": [
+      "Corn / Maize"
+    ],
+    "symptoms": "Small rectangular tan to gray spots strictly delimited by leaf veins (blocky, parallel-sided lesions, 1-6 cm long). In humid weather, lesions develop gray fungal bloom.",
+    "favorable_conditions": "Warm temperatures (24-30\u00b0C) with persistent high humidity (>90%) and long dew periods (>12 hours).",
+    "severity_levels": {
+      "Mild": "Less than 10% leaf area affected on lower foliage.",
+      "Moderate": "10% to 30% leaf canopy affected; lesions advancing into mid-canopy before grain fill.",
+      "Severe": "Greater than 30% leaf area blighted; premature death of upper canopy and ear leaf stalk lodging."
+    },
+    "preventive_measures": [
+      "Select maize hybrid varieties with high GLS tolerance ratings.",
+      "Rotate out of corn for at least 1-2 years to reduce overwintered inoculum in surface residue.",
+      "Adopt tillage practices that bury residue where erosion concerns permit."
+    ],
+    "biological_organic_treatments": [
+      "Apply bio-fungicides containing Bacillus amyloliquefaciens.",
+      "Foliar sulfur dust or wettable sulfur (3 g/L)."
+    ],
+    "chemical_management": [
+      "Fungicide application at VT-R1 (tasseling/silking) stage: Pyraclostrobin + Fluxapyroxad (Priaxor) or Azoxystrobin + Propiconazole (1 ml/L).",
+      "Apply Tebuconazole or Difenoconazole curatives if lesions appear before pollination."
+    ],
+    "field_actions": [
+      "Scout lower leaves bi-weekly prior to tasseling.",
+      "If lesions appear on the third leaf below the ear leaf or higher before silking, spray promptly."
+    ]
+  }
+}

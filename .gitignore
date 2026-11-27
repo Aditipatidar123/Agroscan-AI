@@ -1,0 +1,27 @@
+
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.streamlit/secrets.toml
+node_modules/
+.DS_Store
+
+# Dataset files
+data/crop_dataset_yolo/
+data/*.zip
+raw_datasets/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.weights
+yolov8n.pt
+
+# Training outputs
+runs/
+wandb/
+.ipynb_checkpoints/

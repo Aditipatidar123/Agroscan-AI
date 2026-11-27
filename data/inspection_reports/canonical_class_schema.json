@@ -1,0 +1,100 @@
+[
+  {
+    "class_id": 0,
+    "canonical_name": "tomato_healthy",
+    "plantdoc_raw_name": "Tomato leaf",
+    "total_boxes": 396,
+    "unique_images": 72
+  },
+  {
+    "class_id": 1,
+    "canonical_name": "tomato_early_blight",
+    "plantdoc_raw_name": "Tomato Early blight leaf",
+    "total_boxes": 214,
+    "unique_images": 90
+  },
+  {
+    "class_id": 2,
+    "canonical_name": "tomato_late_blight",
+    "plantdoc_raw_name": "Tomato leaf late blight",
+    "total_boxes": 221,
+    "unique_images": 112
+  },
+  {
+    "class_id": 3,
+    "canonical_name": "tomato_bacterial_spot",
+    "plantdoc_raw_name": "Tomato leaf bacterial spot",
+    "total_boxes": 280,
+    "unique_images": 113
+  },
+  {
+    "class_id": 4,
+    "canonical_name": "tomato_septoria_leaf_spot",
+    "plantdoc_raw_name": "Tomato Septoria leaf spot",
+    "total_boxes": 436,
+    "unique_images": 150
+  },
+  {
+    "class_id": 5,
+    "canonical_name": "tomato_leaf_mold",
+    "plantdoc_raw_name": "Tomato mold leaf",
+    "total_boxes": 293,
+    "unique_images": 91
+  },
+  {
+    "class_id": 6,
+    "canonical_name": "tomato_mosaic_virus",
+    "plantdoc_raw_name": "Tomato leaf mosaic virus",
+    "total_boxes": 261,
+    "unique_images": 55
+  },
+  {
+    "class_id": 7,
+    "canonical_name": "tomato_yellow_leaf_curl",
+    "plantdoc_raw_name": "Tomato leaf yellow virus",
+    "total_boxes": 829,
+    "unique_images": 75
+  },
+  {
+    "class_id": 8,
+    "canonical_name": "potato_healthy",
+    "plantdoc_raw_name": "Potato leaf",
+    "total_boxes": 11,
+    "unique_images": 3
+  },
+  {
+    "class_id": 9,
+    "canonical_name": "potato_early_blight",
+    "plantdoc_raw_name": "Potato leaf early blight",
+    "total_boxes": 333,
+    "unique_images": 120
+  },
+  {
+    "class_id": 10,
+    "canonical_name": "potato_late_blight",
+    "plantdoc_raw_name": "Potato leaf late blight",
+    "total_boxes": 250,
+    "unique_images": 106
+  },
+  {
+    "class_id": 11,
+    "canonical_name": "corn_leaf_blight",
+    "plantdoc_raw_name": "Corn leaf blight",
+    "total_boxes": 372,
+    "unique_images": 193
+  },
+  {
+    "class_id": 12,
+    "canonical_name": "corn_common_rust",
+    "plantdoc_raw_name": "Corn rust leaf",
+    "total_boxes": 127,
+    "unique_images": 116
+  },
+  {
+    "class_id": 13,
+    "canonical_name": "corn_gray_leaf_spot",
+    "plantdoc_raw_name": "Corn Gray leaf spot",
+    "total_boxes": 79,
+    "unique_images": 68
+  }
+]

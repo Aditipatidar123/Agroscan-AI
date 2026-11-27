@@ -1,0 +1,88 @@
+{
+  "dataset_name": "CropDisease-YOLOv8-Target3Crops",
+  "num_classes": 14,
+  "classes": [
+    "tomato_healthy",
+    "tomato_early_blight",
+    "tomato_late_blight",
+    "tomato_bacterial_spot",
+    "tomato_septoria_leaf_spot",
+    "tomato_leaf_mold",
+    "tomato_mosaic_virus",
+    "tomato_yellow_leaf_curl",
+    "potato_healthy",
+    "potato_early_blight",
+    "potato_late_blight",
+    "corn_leaf_blight",
+    "corn_common_rust",
+    "corn_gray_leaf_spot"
+  ],
+  "total_images": 1198,
+  "total_bounding_boxes": 4084,
+  "splits": {
+    "train": {
+      "image_count": 841,
+      "label_file_count": 926,
+      "total_boxes": 2823,
+      "class_box_distribution": {
+        "tomato_healthy": 253,
+        "tomato_early_blight": 160,
+        "tomato_late_blight": 145,
+        "tomato_bacterial_spot": 196,
+        "tomato_septoria_leaf_spot": 326,
+        "tomato_leaf_mold": 198,
+        "tomato_mosaic_virus": 172,
+        "tomato_yellow_leaf_curl": 549,
+        "potato_healthy": 8,
+        "potato_early_blight": 247,
+        "potato_late_blight": 178,
+        "corn_leaf_blight": 249,
+        "corn_common_rust": 89,
+        "corn_gray_leaf_spot": 53
+      }
+    },
+    "val": {
+      "image_count": 170,
+      "label_file_count": 197,
+      "total_boxes": 638,
+      "class_box_distribution": {
+        "tomato_healthy": 59,
+        "tomato_early_blight": 26,
+        "tomato_late_blight": 42,
+        "tomato_bacterial_spot": 60,
+        "tomato_septoria_leaf_spot": 60,
+        "tomato_leaf_mold": 39,
+        "tomato_mosaic_virus": 42,
+        "tomato_yellow_leaf_curl": 147,
+        "potato_healthy": 0,
+        "potato_early_blight": 41,
+        "potato_late_blight": 29,
+        "corn_leaf_blight": 65,
+        "corn_common_rust": 18,
+        "corn_gray_leaf_spot": 10
+      }
+    },
+    "test": {
+      "image_count": 187,
+      "label_file_count": 202,
+      "total_boxes": 623,
+      "class_box_distribution": {
+        "tomato_healthy": 84,
+        "tomato_early_blight": 28,
+        "tomato_late_blight": 34,
+        "tomato_bacterial_spot": 24,
+        "tomato_septoria_leaf_spot": 50,
+        "tomato_leaf_mold": 56,
+        "tomato_mosaic_virus": 47,
+        "tomato_yellow_leaf_curl": 122,
+        "potato_healthy": 3,
+        "potato_early_blight": 45,
+        "potato_late_blight": 42,
+        "corn_leaf_blight": 56,
+        "corn_common_rust": 17,
+        "corn_gray_leaf_spot": 15
+      }
+    }
+  },
+  "data_yaml_path": "C:/Users/HP/Desktop/crop_diceases_/data/crop_dataset_yolo/data.yaml"
+}

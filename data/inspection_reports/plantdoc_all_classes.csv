@@ -1,0 +1,30 @@
+class,total_boxes,unique_images,train_boxes,test_boxes,train_images,test_images
+Apple Scab Leaf,171,93,158,13,83,10
+Apple leaf,247,91,237,10,82,9
+Apple rust leaf,179,89,168,11,79,10
+Bell_pepper leaf,323,61,312,11,53,8
+Bell_pepper leaf spot,264,71,249,15,62,9
+Blueberry leaf,849,116,827,22,106,11
+Cherry leaf,240,57,221,19,47,10
+Corn Gray leaf spot,79,68,75,4,64,4
+Corn leaf blight,372,193,360,12,181,12
+Corn rust leaf,127,116,117,10,106,10
+Peach leaf,620,112,610,10,103,9
+Potato leaf,11,3,11,0,3,0
+Potato leaf early blight,333,120,316,17,112,8
+Potato leaf late blight,250,106,240,10,98,8
+Raspberry leaf,556,119,539,17,112,7
+Soyabean leaf,266,65,246,20,57,8
+Squash Powdery mildew leaf,257,131,251,6,125,6
+Strawberry leaf,492,96,462,30,88,8
+Tomato Early blight leaf,214,90,195,19,81,9
+Tomato Septoria leaf spot,436,150,412,24,140,11
+Tomato leaf,396,72,369,27,64,8
+Tomato leaf bacterial spot,280,113,266,14,104,9
+Tomato leaf late blight,221,112,207,14,102,10
+Tomato leaf mosaic virus,261,55,225,36,45,10
+Tomato leaf yellow virus,829,75,787,42,70,6
+Tomato mold leaf,293,91,277,16,85,6
+Tomato two spotted spider mites leaf,2,2,2,0,2,0
+grape leaf,220,69,205,15,57,12
+grape leaf black rot,133,64,125,8,56,8

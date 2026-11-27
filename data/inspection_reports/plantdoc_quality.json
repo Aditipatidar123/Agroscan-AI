@@ -1,0 +1,18 @@
+{
+  "dataset_name": "PlantDoc (Object Detection Dataset)",
+  "source_repository": "https://github.com/pratikkayal/PlantDoc-Object-Detection-Dataset",
+  "license": "CC BY 4.0",
+  "total_classes_declared": 29,
+  "target_crop_classes": 15,
+  "total_unique_images": 2565,
+  "train_unique_images": 2345,
+  "test_unique_images": 236,
+  "split_overlap_leakage_images": 16,
+  "total_bounding_boxes": 8921,
+  "train_bounding_boxes": 8469,
+  "test_bounding_boxes": 452,
+  "valid_bounding_boxes": 8917,
+  "invalid_bounding_boxes_count": 4,
+  "target_crops_total_boxes": 4104,
+  "target_crops_unique_images": 1333
+}

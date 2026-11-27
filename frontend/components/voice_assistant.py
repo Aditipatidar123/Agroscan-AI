@@ -54,11 +54,11 @@ def render_voice_assistant(text_to_speak: str, lang: str = "English", disease_na
         }}
 
         .voice-card {{
-            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
-            border: 2px solid #4ade80;
+            background: #ffffff;
+            border: 1.5px solid #a7f3d0;
             border-radius: 16px;
-            padding: 16px 20px;
-            box-shadow: 0 4px 16px rgba(16, 185, 129, 0.12);
+            padding: 16px 22px;
+            box-shadow: 0 4px 20px -2px rgba(16, 185, 129, 0.08);
         }}
 
         .voice-header {{

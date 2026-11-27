@@ -1,137 +1,578 @@
 """
-AgroScan AI - UI Styling & Widget Component
-Provides custom CSS styles, bilingual severity badges, and the 5-Pillar Farmer Summary Card.
+AgroScan AI - Premium SaaS UI Components & Styling System
+Provides:
+- Modern CSS design system (Forest green, emerald, soft mint, off-white, sleek typography)
+- Enterprise Top Navigation Bar
+- Compact Hero Section
+- Color-coded Severity Status Badges
+- 5-Pillar Farmer Diagnostic Card (A, B, C, D, E Questions)
+- Modern Metric Cards with Progress Indicators
 """
 
 import streamlit as st
-from typing import Dict, Any
+from typing import Dict, Any, Optional
 
 def inject_custom_styles():
-    """Injects modern, premium CSS styling into Streamlit app."""
+    """Injects high-end, responsive CSS styling for an Enterprise AgriTech SaaS look."""
     st.markdown(
         """
         <style>
-        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap');
         
-        html, body, [class*="css"] {
-            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+        :root {
+            --forest-900: #064e3b;
+            --forest-800: #065f46;
+            --forest-700: #047857;
+            --emerald-600: #059669;
+            --emerald-500: #10b981;
+            --emerald-400: #34d399;
+            --mint-100: #d1fae5;
+            --mint-50: #ecfdf5;
+            --slate-900: #0f172a;
+            --slate-800: #1e293b;
+            --slate-700: #334155;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --slate-200: #e2e8f0;
+            --slate-100: #f1f5f9;
+            --slate-50: #f8fafc;
+            --bg-page: #f8faf9;
+            --card-shadow: 0 4px 20px -2px rgba(16, 24, 40, 0.05), 0 1px 3px rgba(16, 24, 40, 0.03);
+            --card-shadow-hover: 0 12px 30px -4px rgba(16, 185, 129, 0.12), 0 4px 10px -2px rgba(16, 24, 40, 0.04);
         }
 
-        .main-header {
-            background: linear-gradient(135deg, #134e5e 0%, #71b280 100%);
-            padding: 24px;
+        /* Global Font & Viewport */
+        html, body, [class*="css"], [class*="st-"] {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, sans-serif;
+            color: var(--slate-800);
+        }
+
+        .stApp {
+            background-color: var(--bg-page);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.04) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(4, 120, 87, 0.03) 0px, transparent 50%);
+        }
+
+        .block-container {
+            padding-top: 1.5rem !important;
+            padding-bottom: 3.5rem !important;
+            max-width: 1220px !important;
+        }
+
+        /* Hide Streamlit default clutter */
+        #MainMenu {visibility: hidden;}
+        footer {visibility: hidden;}
+        header[data-testid="stHeader"] {background: transparent;}
+
+        /* Top Navigation Header */
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
             border-radius: 16px;
-            color: white;
-            margin-bottom: 24px;
-            box-shadow: 0 8px 24px rgba(19, 78, 94, 0.25);
+            padding: 14px 22px;
+            margin-bottom: 20px;
+            box-shadow: var(--card-shadow);
         }
 
-        .main-header h1 {
-            color: white !important;
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .nav-logo-box {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, var(--forest-800) 0%, var(--emerald-500) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+        }
+
+        .nav-brand-title {
+            font-size: 1.3rem;
             font-weight: 800;
-            margin: 0;
-            font-size: 2.2rem;
+            color: var(--forest-900);
+            letter-spacing: -0.5px;
+            line-height: 1.2;
         }
 
-        .main-header p {
-            color: #e0f2fe;
-            margin: 6px 0 0 0;
-            font-size: 1.05rem;
+        .nav-brand-tag {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--slate-500);
         }
 
-        .severity-badge {
+        .nav-status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--mint-50);
+            border: 1px solid var(--mint-100);
+            color: var(--forest-800);
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 20px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--emerald-500);
+            border-radius: 50%;
             display: inline-block;
-            padding: 9px 20px;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+            animation: pulse-ring 2s infinite;
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(0.9); opacity: 0.8; }
+            50% { transform: scale(1.3); opacity: 1; }
+            100% { transform: scale(0.9); opacity: 0.8; }
+        }
+
+        /* Hero Banner */
+        .hero-banner {
+            background: linear-gradient(135deg, #09392b 0%, #115e44 60%, #168058 100%);
+            border-radius: 18px;
+            padding: 30px 32px;
+            color: #ffffff;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 28px rgba(6, 78, 59, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-banner::after {
+            content: "";
+            position: absolute;
+            right: -60px;
+            bottom: -60px;
+            width: 240px;
+            height: 240px;
+            background: radial-gradient(circle, rgba(52, 211, 153, 0.18) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            color: #d1fae5;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-title {
+            color: #ffffff !important;
+            font-size: 2.1rem;
+            font-weight: 800;
+            margin: 0 0 8px 0;
+            letter-spacing: -0.6px;
+            line-height: 1.25;
+        }
+
+        .hero-subtitle {
+            color: #d1fae5;
+            font-size: 1.02rem;
+            font-weight: 500;
+            margin: 0;
+            max-width: 760px;
+            line-height: 1.5;
+        }
+
+        /* Modern Tabs Navigation */
+        .stTabs [data-baseweb="tab-list"] {
+            gap: 10px;
+            background: #ffffff;
+            padding: 6px 8px;
+            border-radius: 14px;
+            border: 1px solid var(--slate-200);
+            box-shadow: var(--card-shadow);
+            margin-bottom: 20px;
+        }
+
+        .stTabs [data-baseweb="tab"] {
+            border-radius: 10px;
+            padding: 8px 18px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--slate-600);
+            border: none !important;
+            background: transparent;
+            transition: all 0.2s ease;
+        }
+
+        .stTabs [data-baseweb="tab"]:hover {
+            color: var(--forest-800);
+            background: var(--mint-50);
+        }
+
+        .stTabs [aria-selected="true"] {
+            background: var(--mint-100) !important;
+            color: var(--forest-900) !important;
+        }
+
+        /* Modern SaaS Card Styling */
+        .saas-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--card-shadow);
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .saas-card:hover {
+            box-shadow: var(--card-shadow-hover);
+        }
+
+        .card-header-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .card-header-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--slate-900);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Primary Action Button */
+        .stButton button[kind="primary"], .stButton button[data-testid="baseButton-primary"] {
+            background: linear-gradient(135deg, var(--forest-800) 0%, var(--emerald-600) 100%) !important;
+            color: #ffffff !important;
+            font-weight: 700 !important;
+            font-size: 1.02rem !important;
+            border: none !important;
+            border-radius: 12px !important;
+            padding: 12px 28px !important;
+            box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35) !important;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        }
+
+        .stButton button[kind="primary"]:hover {
+            transform: translateY(-2px) !important;
+            box-shadow: 0 8px 22px rgba(5, 150, 105, 0.45) !important;
+            background: linear-gradient(135deg, var(--forest-900) 0%, var(--forest-700) 100%) !important;
+        }
+
+        /* Uploader Area Polish */
+        [data-testid="stFileUploadDropzone"] {
+            background: #ffffff !important;
+            border: 2px dashed #6ee7b7 !important;
+            border-radius: 16px !important;
+            padding: 26px 20px !important;
+            transition: all 0.2s ease !important;
+        }
+
+        [data-testid="stFileUploadDropzone"]:hover {
+            border-color: var(--emerald-500) !important;
+            background: var(--mint-50) !important;
+        }
+
+        /* Severity Badges */
+        .sev-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 18px;
             border-radius: 24px;
             font-weight: 700;
-            font-size: 1.0rem;
-            letter-spacing: 0.3px;
-            margin-bottom: 8px;
+            font-size: 0.92rem;
+            letter-spacing: 0.2px;
         }
 
-        .severity-mild {
-            background-color: #dcfce7;
+        .sev-mild {
+            background: #dcfce7;
             color: #166534;
-            border: 1.5px solid #86efac;
+            border: 1px solid #86efac;
         }
 
-        .severity-moderate {
-            background-color: #ffedd5;
+        .sev-moderate {
+            background: #ffedd5;
             color: #9a3412;
-            border: 1.5px solid #fdba74;
+            border: 1px solid #fdba74;
         }
 
-        .severity-severe {
-            background-color: #fee2e2;
+        .sev-severe {
+            background: #fee2e2;
             color: #991b1b;
-            border: 1.5px solid #fca5a5;
+            border: 1px solid #fca5a5;
         }
 
-        /* 5-Pillar Farmer Summary Card */
-        .farmer-card {
+        /* Metric Dashboard Cards */
+        .metric-card {
             background: #ffffff;
-            border: 2px solid #a7f3d0;
-            border-radius: 16px;
-            padding: 20px 24px;
-            margin: 16px 0;
-            box-shadow: 0 4px 16px rgba(16, 185, 129, 0.08);
+            border: 1px solid var(--slate-200);
+            border-radius: 14px;
+            padding: 16px 18px;
+            box-shadow: var(--card-shadow);
+            transition: all 0.2s ease;
         }
 
-        .farmer-card-healthy {
-            background: #f0fdf4;
-            border: 2px solid #86efac;
-            border-radius: 16px;
-            padding: 20px 24px;
-            margin: 16px 0;
-            box-shadow: 0 4px 16px rgba(34, 197, 94, 0.12);
+        .metric-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--emerald-400);
+            box-shadow: var(--card-shadow-hover);
         }
 
-        .farmer-card-title {
-            font-size: 1.25rem;
+        .metric-label {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--slate-500);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        .metric-value {
+            font-size: 1.7rem;
             font-weight: 800;
-            color: #065f46;
+            color: var(--slate-900);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .metric-subtext {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--forest-700);
+            margin-top: 6px;
+        }
+
+        .metric-meter {
+            height: 5px;
+            width: 100%;
+            background: var(--slate-100);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+
+        .metric-meter-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--emerald-500) 0%, var(--forest-800) 100%);
+            border-radius: 10px;
+        }
+
+        /* 5-Pillar Action Card */
+        .action-card {
+            background: #ffffff;
+            border: 1px solid #bbf7d0;
+            border-radius: 18px;
+            padding: 22px 24px;
+            margin: 20px 0;
+            box-shadow: 0 4px 18px rgba(16, 185, 129, 0.08);
+        }
+
+        .action-card-header {
+            font-size: 1.22rem;
+            font-weight: 800;
+            color: var(--forest-900);
             margin-bottom: 16px;
             display: flex;
             align-items: center;
             gap: 10px;
-            border-bottom: 1.5px solid #e2e8f0;
+            border-bottom: 1px solid var(--slate-200);
             padding-bottom: 10px;
         }
 
-        .pillar-row {
-            margin-bottom: 14px;
-            padding: 10px 14px;
-            border-radius: 10px;
-            background: #f8fafc;
-            border-left: 4px solid #10b981;
+        .action-row {
+            margin-bottom: 12px;
+            padding: 12px 16px;
+            border-radius: 12px;
+            background: #fafbfc;
+            border: 1px solid var(--slate-200);
+            border-left: 4px solid var(--emerald-500);
+            transition: all 0.2s ease;
         }
 
-        .pillar-row:last-child {
-            margin-bottom: 0;
+        .action-row:hover {
+            background: #ffffff;
+            border-color: #cbd5e1;
         }
 
-        .pillar-q {
-            font-size: 0.98rem;
-            font-weight: 700;
-            color: #1e293b;
+        .action-q {
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--slate-900);
             margin-bottom: 4px;
         }
 
-        .pillar-a {
-            font-size: 0.94rem;
-            color: #334155;
+        .action-a {
+            font-size: 0.92rem;
+            color: var(--slate-700);
+            line-height: 1.55;
+        }
+
+        /* Image Display Grid Frames */
+        .image-frame {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: 14px;
+            padding: 10px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .image-frame-title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--slate-800);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Sidebar Styling */
+        [data-testid="stSidebar"] {
+            background-color: #ffffff !important;
+            border-right: 1px solid var(--slate-200) !important;
+        }
+
+        [data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 {
+            color: var(--forest-900) !important;
+            font-size: 1.05rem !important;
+            font-weight: 800 !important;
+        }
+
+        .sidebar-section-card {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 14px;
+        }
+
+        /* Pathogen Spec Cards */
+        .spec-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .spec-lbl {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--slate-500);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .spec-val {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--slate-900);
+        }
+
+        /* Action Checklist Card */
+        .advisory-item {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 12px 16px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+            transition: all 0.2s ease;
+        }
+
+        .advisory-item:hover {
+            border-color: var(--emerald-400);
+            background: var(--mint-50);
+        }
+
+        .advisory-bullet {
+            font-size: 1.1rem;
+            line-height: 1;
+            margin-top: 2px;
+        }
+
+        .advisory-desc {
+            font-size: 0.93rem;
+            color: var(--slate-800);
             line-height: 1.5;
+            font-weight: 500;
         }
         </style>
         """,
         unsafe_allow_html=True
     )
 
+def render_top_navbar(lang: str = "English"):
+    """Renders a modern top SaaS navigation header."""
+    is_hi = (lang == "Hindi")
+    tagline = "उन्नत फसल स्वास्थ्य एवं निदान मंच" if is_hi else "Enterprise Crop Health Intelligence Platform"
+    status_text = "YOLOv8s • ONNX Edge Ready"
+    
+    st.markdown(
+        f"""
+        <div class="top-nav">
+            <div class="nav-left">
+                <div class="nav-logo-box">🌱</div>
+                <div>
+                    <div class="nav-brand-title">AgroScan AI</div>
+                    <div class="nav-brand-tag">{tagline}</div>
+                </div>
+            </div>
+            <div class="nav-status-pill">
+                <span class="pulse-dot"></span>
+                <span>{status_text}</span>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
+def render_hero_section(ui: Dict[str, str]):
+    """Renders a compact, high-impact hero banner."""
+    st.markdown(
+        f"""
+        <div class="hero-banner">
+            <div class="hero-badge">{ui['hero_badge']}</div>
+            <h1 class="hero-title">{ui['hero_title']}</h1>
+            <p class="hero-subtitle">{ui['hero_subtitle']}</p>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
 def render_severity_badge(level: str, percentage: float, lang: str = "English") -> str:
-    """Renders HTML badge according to severity category in English or Hindi."""
+    """Renders modern color-coded severity badge."""
     level_lower = level.lower()
     icon = "🟢" if level_lower == "mild" else ("🟡" if level_lower == "moderate" else "🔴")
-    css_class = f"severity-{level_lower}"
+    css_class = f"sev-{level_lower}"
     
     if lang == "Hindi":
         hi_levels = {
@@ -141,16 +582,43 @@ def render_severity_badge(level: str, percentage: float, lang: str = "English") 
         }
         lvl_display = hi_levels.get(level_lower, level)
         return f"""
-        <div class="severity-badge {css_class}">
-            {icon} बीमारी का स्तर: {lvl_display} ({percentage:.1f}% पत्ती क्षेत्र)
+        <div class="sev-badge {css_class}">
+            <span>{icon}</span>
+            <span>बीमारी का स्तर: <strong>{lvl_display}</strong></span>
+            <span>•</span>
+            <span>{percentage:.1f}% पत्ती क्षेत्र</span>
         </div>
         """
     else:
         return f"""
-        <div class="severity-badge {css_class}">
-            {icon} Severity Level: {level} ({percentage:.1f}% Foliage Area)
+        <div class="sev-badge {css_class}">
+            <span>{icon}</span>
+            <span>Severity Level: <strong>{level}</strong></span>
+            <span>•</span>
+            <span>{percentage:.1f}% Foliage Area</span>
         </div>
         """
+
+def render_metric_card(title: str, value: str, subtext: str = "", progress_pct: Optional[float] = None) -> str:
+    """Returns HTML for an individual modern metric card."""
+    meter_html = ""
+    if progress_pct is not None:
+        clamp = max(0.0, min(100.0, progress_pct))
+        meter_html = f"""
+        <div class="metric-meter">
+            <div class="metric-meter-fill" style="width: {clamp:.1f}%;"></div>
+        </div>
+        """
+    subtext_html = f'<div class="metric-subtext">{subtext}</div>' if subtext else ""
+    
+    return f"""
+    <div class="metric-card">
+        <div class="metric-label">{title}</div>
+        <div class="metric-value">{value}</div>
+        {meter_html}
+        {subtext_html}
+    </div>
+    """
 
 def render_farmer_summary_card(
     points: Dict[str, str], 
@@ -158,31 +626,33 @@ def render_farmer_summary_card(
     is_healthy: bool = False
 ):
     """
-    Renders the prominent 5-Pillar Farmer Summary Card
-    answering questions A, B, C, D, and E in clean, farmer-friendly language.
+    Renders the modern 5-Pillar Farmer Summary Card
+    answering questions A, B, C, D, and E in clean SaaS layout.
     """
     is_hindi = (lang == "Hindi")
     card_title = "🌾 किसान समाधान रिपोर्ट (मुख्य 5 बातें)" if is_hindi else "🌾 Farmer Action & Diagnostic Summary (5 Key Takeaways)"
     
     if is_healthy:
         html = f"""
-        <div class="farmer-card-healthy">
-            <div class="farmer-card-title">{card_title}</div>
-            <div class="pillar-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="pillar-q">🌱 {'पौधे की स्थिति' if is_hindi else 'Crop Condition'}</div>
-                <div class="pillar-a"><strong>{points['what']}</strong></div>
+        <div class="action-card" style="border-color: #86efac; background: #f0fdf4;">
+            <div class="action-card-header" style="color: #14532d;">
+                <span>{card_title}</span>
             </div>
-            <div class="pillar-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="pillar-q">🔬 {'जांच परिणाम' if is_hindi else 'Diagnostic Findings'}</div>
-                <div class="pillar-a">{points['problem']}</div>
+            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
+                <div class="action-q">🌱 {'पौधे की स्थिति' if is_hindi else 'Crop Condition'}</div>
+                <div class="action-a"><strong>{points['what']}</strong></div>
             </div>
-            <div class="pillar-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="pillar-q">🚜 {'किसान के लिए सलाह' if is_hindi else 'Advice for Farmer'}</div>
-                <div class="pillar-a">{points['immediate']}</div>
+            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
+                <div class="action-q">🔬 {'जांच परिणाम' if is_hindi else 'Diagnostic Findings'}</div>
+                <div class="action-a">{points['problem']}</div>
             </div>
-            <div class="pillar-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="pillar-q">🛡️ {'नियमित देखभाल' if is_hindi else 'Care Routine'}</div>
-                <div class="pillar-a">{points['prevention']}</div>
+            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
+                <div class="action-q">🚜 {'किसान के लिए सलाह' if is_hindi else 'Advice for Farmer'}</div>
+                <div class="action-a">{points['immediate']}</div>
+            </div>
+            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
+                <div class="action-q">🛡️ {'नियमित देखभाल' if is_hindi else 'Care Routine'}</div>
+                <div class="action-a">{points['prevention']}</div>
             </div>
         </div>
         """
@@ -194,27 +664,29 @@ def render_farmer_summary_card(
         q_e = "E. आगे बीमारी से बचाव कैसे करें?" if is_hindi else "E. How to prevent this in the future?"
 
         html = f"""
-        <div class="farmer-card">
-            <div class="farmer-card-title">{card_title}</div>
-            <div class="pillar-row" style="border-left-color: #e11d48;">
-                <div class="pillar-q">🔍 {q_a}</div>
-                <div class="pillar-a"><strong>{points['what']}</strong></div>
+        <div class="action-card">
+            <div class="action-card-header">
+                <span>{card_title}</span>
             </div>
-            <div class="pillar-row" style="border-left-color: #f59e0b;">
-                <div class="pillar-q">🌿 {q_b}</div>
-                <div class="pillar-a">{points['problem']}</div>
+            <div class="action-row" style="border-left-color: #e11d48;">
+                <div class="action-q">🔍 {q_a}</div>
+                <div class="action-a"><strong>{points['what']}</strong></div>
             </div>
-            <div class="pillar-row" style="border-left-color: #ea580c;">
-                <div class="pillar-q">⚠️ {q_c}</div>
-                <div class="pillar-a">{points['severity']}</div>
+            <div class="action-row" style="border-left-color: #f59e0b;">
+                <div class="action-q">🌿 {q_b}</div>
+                <div class="action-a">{points['problem']}</div>
             </div>
-            <div class="pillar-row" style="border-left-color: #10b981;">
-                <div class="pillar-q">🚜 {q_d}</div>
-                <div class="pillar-a"><strong>{points['immediate']}</strong></div>
+            <div class="action-row" style="border-left-color: #ea580c;">
+                <div class="action-q">⚠️ {q_c}</div>
+                <div class="action-a">{points['severity']}</div>
             </div>
-            <div class="pillar-row" style="border-left-color: #0284c7;">
-                <div class="pillar-q">🛡️ {q_e}</div>
-                <div class="pillar-a">{points['prevention']}</div>
+            <div class="action-row" style="border-left-color: #10b981;">
+                <div class="action-q">🚜 {q_d}</div>
+                <div class="action-a"><strong>{points['immediate']}</strong></div>
+            </div>
+            <div class="action-row" style="border-left-color: #0284c7;">
+                <div class="action-q">🛡️ {q_e}</div>
+                <div class="action-a">{points['prevention']}</div>
             </div>
         </div>
         """

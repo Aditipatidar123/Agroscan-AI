@@ -229,7 +229,21 @@ def inject_custom_styles():
             color: var(--forest-900) !important;
         }
 
-        /* Modern SaaS Card Styling */
+        /* Modern SaaS Card & Streamlit Native Border Container Polish */
+        [data-testid="stVerticalBlockBorderWrapper"] {
+            background: #ffffff !important;
+            border: 1px solid var(--slate-200) !important;
+            border-radius: 16px !important;
+            padding: 22px 24px !important;
+            margin-bottom: 20px !important;
+            box-shadow: var(--card-shadow) !important;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        }
+
+        [data-testid="stVerticalBlockBorderWrapper"]:hover {
+            box-shadow: var(--card-shadow-hover) !important;
+        }
+
         .saas-card {
             background: #ffffff;
             border: 1px solid var(--slate-200);
@@ -530,43 +544,36 @@ def inject_custom_styles():
         unsafe_allow_html=True
     )
 
+def clean_html(html_str: str) -> str:
+    """Strips leading/trailing whitespace and line indentation so Markdown parses HTML cleanly without treating it as an indented code block."""
+    return "".join(line.strip() for line in html_str.strip().splitlines() if line.strip())
+
 def render_top_navbar(lang: str = "English"):
     """Renders a modern top SaaS navigation header."""
     is_hi = (lang == "Hindi")
     tagline = "उन्नत फसल स्वास्थ्य एवं निदान मंच" if is_hi else "Enterprise Crop Health Intelligence Platform"
     status_text = "YOLOv8s • ONNX Edge Ready"
-    
-    st.markdown(
-        f"""
-        <div class="top-nav">
-            <div class="nav-left">
-                <div class="nav-logo-box">🌱</div>
-                <div>
-                    <div class="nav-brand-title">AgroScan AI</div>
-                    <div class="nav-brand-tag">{tagline}</div>
-                </div>
-            </div>
-            <div class="nav-status-pill">
-                <span class="pulse-dot"></span>
-                <span>{status_text}</span>
-            </div>
-        </div>
-        """,
-        unsafe_allow_html=True
+    html = (
+        f'<div class="top-nav">'
+        f'<div class="nav-left">'
+        f'<div class="nav-logo-box">🌱</div>'
+        f'<div><div class="nav-brand-title">AgroScan AI</div><div class="nav-brand-tag">{tagline}</div></div>'
+        f'</div>'
+        f'<div class="nav-status-pill"><span class="pulse-dot"></span><span>{status_text}</span></div>'
+        f'</div>'
     )
+    st.markdown(html, unsafe_allow_html=True)
 
 def render_hero_section(ui: Dict[str, str]):
     """Renders a compact, high-impact hero banner."""
-    st.markdown(
-        f"""
-        <div class="hero-banner">
-            <div class="hero-badge">{ui['hero_badge']}</div>
-            <h1 class="hero-title">{ui['hero_title']}</h1>
-            <p class="hero-subtitle">{ui['hero_subtitle']}</p>
-        </div>
-        """,
-        unsafe_allow_html=True
+    html = (
+        f'<div class="hero-banner">'
+        f'<div class="hero-badge">{ui["hero_badge"]}</div>'
+        f'<h1 class="hero-title">{ui["hero_title"]}</h1>'
+        f'<p class="hero-subtitle">{ui["hero_subtitle"]}</p>'
+        f'</div>'
     )
+    st.markdown(html, unsafe_allow_html=True)
 
 def render_severity_badge(level: str, percentage: float, lang: str = "English") -> str:
     """Renders modern color-coded severity badge."""
@@ -581,44 +588,18 @@ def render_severity_badge(level: str, percentage: float, lang: str = "English") 
             "severe": "गंभीर (Severe)"
         }
         lvl_display = hi_levels.get(level_lower, level)
-        return f"""
-        <div class="sev-badge {css_class}">
-            <span>{icon}</span>
-            <span>बीमारी का स्तर: <strong>{lvl_display}</strong></span>
-            <span>•</span>
-            <span>{percentage:.1f}% पत्ती क्षेत्र</span>
-        </div>
-        """
+        return f'<div class="sev-badge {css_class}"><span>{icon}</span><span>बीमारी का स्तर: <strong>{lvl_display}</strong></span><span>•</span><span>{percentage:.1f}% पत्ती क्षेत्र</span></div>'
     else:
-        return f"""
-        <div class="sev-badge {css_class}">
-            <span>{icon}</span>
-            <span>Severity Level: <strong>{level}</strong></span>
-            <span>•</span>
-            <span>{percentage:.1f}% Foliage Area</span>
-        </div>
-        """
+        return f'<div class="sev-badge {css_class}"><span>{icon}</span><span>Severity Level: <strong>{level}</strong></span><span>•</span><span>{percentage:.1f}% Foliage Area</span></div>'
 
 def render_metric_card(title: str, value: str, subtext: str = "", progress_pct: Optional[float] = None) -> str:
     """Returns HTML for an individual modern metric card."""
     meter_html = ""
     if progress_pct is not None:
         clamp = max(0.0, min(100.0, progress_pct))
-        meter_html = f"""
-        <div class="metric-meter">
-            <div class="metric-meter-fill" style="width: {clamp:.1f}%;"></div>
-        </div>
-        """
+        meter_html = f'<div class="metric-meter"><div class="metric-meter-fill" style="width: {clamp:.1f}%;"></div></div>'
     subtext_html = f'<div class="metric-subtext">{subtext}</div>' if subtext else ""
-    
-    return f"""
-    <div class="metric-card">
-        <div class="metric-label">{title}</div>
-        <div class="metric-value">{value}</div>
-        {meter_html}
-        {subtext_html}
-    </div>
-    """
+    return f'<div class="metric-card"><div class="metric-label">{title}</div><div class="metric-value">{value}</div>{meter_html}{subtext_html}</div>'
 
 def render_farmer_summary_card(
     points: Dict[str, str], 
@@ -633,29 +614,15 @@ def render_farmer_summary_card(
     card_title = "🌾 किसान समाधान रिपोर्ट (मुख्य 5 बातें)" if is_hindi else "🌾 Farmer Action & Diagnostic Summary (5 Key Takeaways)"
     
     if is_healthy:
-        html = f"""
-        <div class="action-card" style="border-color: #86efac; background: #f0fdf4;">
-            <div class="action-card-header" style="color: #14532d;">
-                <span>{card_title}</span>
-            </div>
-            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="action-q">🌱 {'पौधे की स्थिति' if is_hindi else 'Crop Condition'}</div>
-                <div class="action-a"><strong>{points['what']}</strong></div>
-            </div>
-            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="action-q">🔬 {'जांच परिणाम' if is_hindi else 'Diagnostic Findings'}</div>
-                <div class="action-a">{points['problem']}</div>
-            </div>
-            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="action-q">🚜 {'किसान के लिए सलाह' if is_hindi else 'Advice for Farmer'}</div>
-                <div class="action-a">{points['immediate']}</div>
-            </div>
-            <div class="action-row" style="border-left-color: #22c55e; background: #ffffff;">
-                <div class="action-q">🛡️ {'नियमित देखभाल' if is_hindi else 'Care Routine'}</div>
-                <div class="action-a">{points['prevention']}</div>
-            </div>
-        </div>
-        """
+        html = (
+            f'<div class="action-card" style="border-color: #86efac; background: #f0fdf4;">'
+            f'<div class="action-card-header" style="color: #14532d;"><span>{card_title}</span></div>'
+            f'<div class="action-row" style="border-left-color: #22c55e; background: #ffffff;"><div class="action-q">🌱 {"पौधे की स्थिति" if is_hindi else "Crop Condition"}</div><div class="action-a"><strong>{points["what"]}</strong></div></div>'
+            f'<div class="action-row" style="border-left-color: #22c55e; background: #ffffff;"><div class="action-q">🔬 {"जांच परिणाम" if is_hindi else "Diagnostic Findings"}</div><div class="action-a">{points["problem"]}</div></div>'
+            f'<div class="action-row" style="border-left-color: #22c55e; background: #ffffff;"><div class="action-q">🚜 {"किसान के लिए सलाह" if is_hindi else "Advice for Farmer"}</div><div class="action-a">{points["immediate"]}</div></div>'
+            f'<div class="action-row" style="border-left-color: #22c55e; background: #ffffff;"><div class="action-q">🛡️ {"नियमित देखभाल" if is_hindi else "Care Routine"}</div><div class="action-a">{points["prevention"]}</div></div>'
+            f'</div>'
+        )
     else:
         q_a = "A. बीमारी क्या है?" if is_hindi else "A. What is the disease?"
         q_b = "B. पौधे में क्या समस्या दिखाई दी?" if is_hindi else "B. What problem was observed on the plant?"
@@ -663,32 +630,15 @@ def render_farmer_summary_card(
         q_d = "D. अभी किसान को क्या करना चाहिए?" if is_hindi else "D. What should the farmer do right now?"
         q_e = "E. आगे बीमारी से बचाव कैसे करें?" if is_hindi else "E. How to prevent this in the future?"
 
-        html = f"""
-        <div class="action-card">
-            <div class="action-card-header">
-                <span>{card_title}</span>
-            </div>
-            <div class="action-row" style="border-left-color: #e11d48;">
-                <div class="action-q">🔍 {q_a}</div>
-                <div class="action-a"><strong>{points['what']}</strong></div>
-            </div>
-            <div class="action-row" style="border-left-color: #f59e0b;">
-                <div class="action-q">🌿 {q_b}</div>
-                <div class="action-a">{points['problem']}</div>
-            </div>
-            <div class="action-row" style="border-left-color: #ea580c;">
-                <div class="action-q">⚠️ {q_c}</div>
-                <div class="action-a">{points['severity']}</div>
-            </div>
-            <div class="action-row" style="border-left-color: #10b981;">
-                <div class="action-q">🚜 {q_d}</div>
-                <div class="action-a"><strong>{points['immediate']}</strong></div>
-            </div>
-            <div class="action-row" style="border-left-color: #0284c7;">
-                <div class="action-q">🛡️ {q_e}</div>
-                <div class="action-a">{points['prevention']}</div>
-            </div>
-        </div>
-        """
+        html = (
+            f'<div class="action-card">'
+            f'<div class="action-card-header"><span>{card_title}</span></div>'
+            f'<div class="action-row" style="border-left-color: #e11d48;"><div class="action-q">🔍 {q_a}</div><div class="action-a"><strong>{points["what"]}</strong></div></div>'
+            f'<div class="action-row" style="border-left-color: #f59e0b;"><div class="action-q">🌿 {q_b}</div><div class="action-a">{points["problem"]}</div></div>'
+            f'<div class="action-row" style="border-left-color: #ea580c;"><div class="action-q">⚠️ {q_c}</div><div class="action-a">{points["severity"]}</div></div>'
+            f'<div class="action-row" style="border-left-color: #10b981;"><div class="action-q">🚜 {q_d}</div><div class="action-a"><strong>{points["immediate"]}</strong></div></div>'
+            f'<div class="action-row" style="border-left-color: #0284c7;"><div class="action-q">🛡️ {q_e}</div><div class="action-a">{points["prevention"]}</div></div>'
+            f'</div>'
+        )
 
     st.markdown(html, unsafe_allow_html=True)

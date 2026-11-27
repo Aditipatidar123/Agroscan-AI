@@ -43,41 +43,36 @@ def render_advisory_section(
 
     col1, col2 = st.columns(2)
     with col1:
-        st.markdown(
-            f"""
-            <div class="spec-card">
-                <div class="spec-lbl">🔬 {ui['scientific_name']}</div>
-                <div class="spec-val" style="font-style: italic; color: #047857;">{sci_val}</div>
-                <div style="margin-top: 10px;" class="spec-lbl">🌾 {ui['host_crops']}</div>
-                <div class="spec-val">{crop_str}</div>
-            </div>
-            """,
-            unsafe_allow_html=True
+        spec1 = (
+            f'<div class="spec-card">'
+            f'<div class="spec-lbl">🔬 {ui["scientific_name"]}</div>'
+            f'<div class="spec-val" style="font-style: italic; color: #047857;">{sci_val}</div>'
+            f'<div style="margin-top: 10px;" class="spec-lbl">🌾 {ui["host_crops"]}</div>'
+            f'<div class="spec-val">{crop_str}</div>'
+            f'</div>'
         )
+        st.markdown(spec1, unsafe_allow_html=True)
     with col2:
         sev_html = f'<div style="margin-top: 10px;" class="spec-lbl">📊 {ui["severity_impact"]}</div><div class="spec-val" style="font-size: 0.88rem; font-weight: 500;">{sev_note}</div>' if sev_note else ""
-        st.markdown(
-            f"""
-            <div class="spec-card">
-                <div class="spec-lbl">☁️ {ui['favorable_conditions']}</div>
-                <div class="spec-val" style="font-size: 0.88rem; font-weight: 500;">{cond_val}</div>
-                {sev_html}
-            </div>
-            """,
-            unsafe_allow_html=True
+        spec2 = (
+            f'<div class="spec-card">'
+            f'<div class="spec-lbl">☁️ {ui["favorable_conditions"]}</div>'
+            f'<div class="spec-val" style="font-size: 0.88rem; font-weight: 500;">{cond_val}</div>'
+            f'{sev_html}'
+            f'</div>'
         )
+        st.markdown(spec2, unsafe_allow_html=True)
 
     # Clinical symptoms expander
     if adv.get("symptoms"):
         with st.expander(f"{ui['clinical_symptoms']}", expanded=False):
-            st.markdown(
-                f"""
-                <div style="padding: 10px 14px; background: #f8fafc; border-left: 3px solid #10b981; border-radius: 8px; font-size: 0.94rem; line-height: 1.6; color: #1e293b;">
-                    {adv.get('symptoms')}
-                </div>
-                """,
-                unsafe_allow_html=True
+            sym_html = (
+                f'<div style="padding: 10px 14px; background: #f8fafc; border-left: 3px solid #10b981; '
+                f'border-radius: 8px; font-size: 0.94rem; line-height: 1.6; color: #1e293b;">'
+                f'{adv.get("symptoms")}'
+                f'</div>'
             )
+            st.markdown(sym_html, unsafe_allow_html=True)
 
     st.write("")
 
@@ -94,12 +89,7 @@ def render_advisory_section(
         if preventive:
             for item in preventive:
                 st.markdown(
-                    f"""
-                    <div class="advisory-item">
-                        <span class="advisory-bullet">🛡️</span>
-                        <span class="advisory-desc">{item}</span>
-                    </div>
-                    """,
+                    f'<div class="advisory-item"><span class="advisory-bullet">🛡️</span><span class="advisory-desc">{item}</span></div>',
                     unsafe_allow_html=True
                 )
         else:
@@ -111,12 +101,7 @@ def render_advisory_section(
         if bio:
             for item in bio:
                 st.markdown(
-                    f"""
-                    <div class="advisory-item">
-                        <span class="advisory-bullet">🌿</span>
-                        <span class="advisory-desc">{item}</span>
-                    </div>
-                    """,
+                    f'<div class="advisory-item"><span class="advisory-bullet">🌿</span><span class="advisory-desc">{item}</span></div>',
                     unsafe_allow_html=True
                 )
         else:
@@ -127,21 +112,12 @@ def render_advisory_section(
         chem = adv.get("chemical_management", [])
         if chem:
             st.markdown(
-                f"""
-                <div style="background: #fffbeb; border: 1.5px solid #fde68a; border-radius: 12px; padding: 12px 16px; margin-bottom: 14px; color: #92400e; font-size: 0.9rem; font-weight: 600;">
-                    {ui['chem_warning']}
-                </div>
-                """,
+                f'<div style="background: #fffbeb; border: 1.5px solid #fde68a; border-radius: 12px; padding: 12px 16px; margin-bottom: 14px; color: #92400e; font-size: 0.9rem; font-weight: 600;">{ui["chem_warning"]}</div>',
                 unsafe_allow_html=True
             )
             for item in chem:
                 st.markdown(
-                    f"""
-                    <div class="advisory-item" style="border-left: 3px solid #f59e0b;">
-                        <span class="advisory-bullet">🧪</span>
-                        <span class="advisory-desc">{item}</span>
-                    </div>
-                    """,
+                    f'<div class="advisory-item" style="border-left: 3px solid #f59e0b;"><span class="advisory-bullet">🧪</span><span class="advisory-desc">{item}</span></div>',
                     unsafe_allow_html=True
                 )
         else:
@@ -153,12 +129,7 @@ def render_advisory_section(
         if actions:
             for item in actions:
                 st.markdown(
-                    f"""
-                    <div class="advisory-item" style="border-left: 3px solid #ef4444;">
-                        <span class="advisory-bullet">🚩</span>
-                        <span class="advisory-desc"><strong>{item}</strong></span>
-                    </div>
-                    """,
+                    f'<div class="advisory-item" style="border-left: 3px solid #ef4444;"><span class="advisory-bullet">🚩</span><span class="advisory-desc"><strong>{item}</strong></span></div>',
                     unsafe_allow_html=True
                 )
         else:
